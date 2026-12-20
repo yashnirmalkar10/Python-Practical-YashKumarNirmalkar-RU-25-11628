@@ -1,0 +1,90 @@
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime factors & prime check
+2. Armstrong & Palindrome check
+3. GCD / LCM
+4. Numeric pyramid pattern
+5. (Future option - coming soon)
+0. Exit
+Enter your choice:   Invalid choice, try again.
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime factors & prime check
+2. Armstrong & Palindrome check
+3. GCD / LCM
+4. Numeric pyramid pattern
+5. (Future option - coming soon)
+0. Exit
+Enter your choice: Enter a number: Prime factors of 360: [2, 2, 2, 3, 3, 5]
+360 is NOT a prime number.
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime factors & prime check
+2. Armstrong & Palindrome check
+3. GCD / LCM
+4. Numeric pyramid pattern
+5. (Future option - coming soon)
+0. Exit
+Enter your choice: Enter a number: Prime factors of 97: [97]
+97 is a PRIME number.
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime factors & prime check
+2. Armstrong & Palindrome check
+3. GCD / LCM
+4. Numeric pyramid pattern
+5. (Future option - coming soon)
+0. Exit
+Enter your choice: Enter a number: 153 is an Armstrong number.
+153 is NOT a Palindrome.
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime factors & prime check
+2. Armstrong & Palindrome check
+3. GCD / LCM
+4. Numeric pyramid pattern
+5. (Future option - coming soon)
+0. Exit
+Enter your choice: Enter a number: 121 is NOT an Armstrong number.
+121 is a Palindrome.
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime factors & prime check
+2. Armstrong & Palindrome check
+3. GCD / LCM
+4. Numeric pyramid pattern
+5. (Future option - coming soon)
+0. Exit
+Enter your choice: Enter first number: Enter second number: GCD(12, 18) = 6
+LCM(12, 18) = 36
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime factors & prime check
+2. Armstrong & Palindrome check
+3. GCD / LCM
+4. Numeric pyramid pattern
+5. (Future option - coming soon)
+0. Exit
+Enter your choice: Enter number of rows:     1 
+   1 2 
+  1 2 3 
+ 1 2 3 4 
+1 2 3 4 5 
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime factors & prime check
+2. Armstrong & Palindrome check
+3. GCD / LCM
+4. Numeric pyramid pattern
+5. (Future option - coming soon)
+0. Exit
+Enter your choice:   This option is reserved for future use.
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime factors & prime check
+2. Armstrong & Palindrome check
+3. GCD / LCM
+4. Numeric pyramid pattern
+5. (Future option - coming soon)
+0. Exit
+Enter your choice: Goodbye!

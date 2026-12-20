@@ -1,0 +1,29 @@
+   Student  Maths  Physics  Chemistry  English  CS  Total  Percentage Grade
+Student_01     67       99         95       54  59    374        74.8     B
+Student_02     53       80         65       84  25    307        61.4     C
+Student_03    100       64         82       63  57    366        73.2     B
+Student_04     77       86         61       62  82    368        73.6     B
+Student_05     45       30         75       50  25    225        45.0     D
+Student_06     46       55         37       30  67    235        47.0     D
+Student_07     88       60         48       75  83    354        70.8     B
+Student_08     59       79         91       61  46    336        67.2     B
+Student_09     74       72         92       35  50    323        64.6     C
+Student_10     46       25         69       79  48    267        53.4     C
+
+Subject averages:
+ Maths        64.29
+Physics      67.71
+Chemistry    71.12
+English      64.00
+CS           64.46
+dtype: float64
+
+Grade distribution:
+ Grade
+A     3
+B    10
+C     9
+D     2
+Name: count, dtype: int64
+
+Saved: bar_chart.png, pie_chart.png, histogram.png, students_data.csv

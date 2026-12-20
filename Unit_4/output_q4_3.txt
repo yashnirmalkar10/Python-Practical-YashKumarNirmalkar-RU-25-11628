@@ -1,0 +1,49 @@
+Shape of 1D array : (120,)
+Matrix shape      : (30, 4)
+Weekly view shape : (3, 10, 4)
+First 5 days:
+ [[271. 819. 723. 551.]
+ [546.  -1. 268. 757.]
+ [361. 275. 621. 980.]
+ [788. 808. 773. 828.]
+ [610. 302. 871. 560.]]
+
+Invalid readings at (day, store): [(1, 1), (9, 1), (16, 0), (24, 3)]
+Column medians used: [610. 574. 636. 654.]
+
+--- Statistics ---
+Store-wise total : [17981. 18032. 19050. 18628.]
+Store-wise mean  : [599.37 601.07 635.   620.93]
+Store-wise std   : [222.38 197.46 197.89 233.8 ]
+Best day per store (argmax, 0-based): [20 11 16  2]
+Day-wise total (first 5): [2364. 2145. 2237. 3197. 2343.]
+Day-wise mean  (first 5): [591.   536.25 559.25 799.25 585.75]
+Best store overall: Raipur
+
+--- Slicing ---
+Block 2 (days 11-20) total per store: [4688. 6014. 7168. 5869.]
+Store 'Raipur' first 7 days: [723. 268. 621. 773. 871. 346. 521.]
+Days 10-12, stores 1-2:
+ [[574. 421.]
+ [806. 760.]
+ [976. 556.]]
+
+--- Boolean indexing: outliers above 90th percentile ---
+90th percentile = 871.20
+Outlier values: [873. 886. 910. 914. 918. 924. 938. 941. 952. 974. 976. 980.]
+Outlier count : 12
+
+--- Broadcasting ---
+Percentage share (first 3 days):
+ [[1.51 4.54 3.8  2.96]
+ [3.04 3.18 1.41 4.06]
+ [2.01 1.53 3.26 5.26]]
+Values with 18% tax (first 3 days):
+ [[ 319.78  966.42  853.14  650.18]
+ [ 644.28  677.32  316.24  893.26]
+ [ 425.98  324.5   732.78 1156.4 ]]
+Z-score normalised (first 3 days):
+ [[-1.48  1.1   0.44 -0.3 ]
+ [-0.24 -0.14 -1.85  0.58]
+ [-1.07 -1.65 -0.07  1.54]]
+Normalised column means (~0): [-0. -0. -0.  0.]

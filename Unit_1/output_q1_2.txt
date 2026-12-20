@@ -1,0 +1,23 @@
+Enter a paragraph: Enter a candidate password: 
+===== TEXT FORENSICS REPORT =====
+Words      : 18
+Sentences  : 5
+Uppercase  : 5
+Lowercase  : 71
+Digits     : 11
+Spaces     : 17
+Special    : 6
+Palindrome words : ['Anna', 'Madam', 'level', 'noon']
+Each word reversed : madaM annA detisiv level 5 no yadnoM tcatnoC em ta moc.liamg@amrahs.luhar ro llac 0123456789 won sI ti noon
+Word order reversed: noon it Is now 9876543210 call or rahul.sharma@gmail.com at me Contact Monday on 5 level visited Anna Madam
+First 20 chars     : 'Madam Anna visited l'
+Last 10 chars      : 's it noon?'
+Masked preview     : Madam Anna visited level 5 on Monday. Contact me at r***********@gmail.com or call ******3210 now! Is it noon?
+
+--- PASSWORD AUDIT ---
+  [PASS] Length >= 10
+  [PASS] Has upper & lower case
+  [PASS] Has a digit
+  [PASS] Has a symbol
+  [PASS] No spaces
+Strength score: 5/5 (Very Strong)

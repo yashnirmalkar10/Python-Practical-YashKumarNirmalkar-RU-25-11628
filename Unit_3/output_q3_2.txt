@@ -1,0 +1,13 @@
+============================================================
+                   MONTHLY PAYROLL REPORT                   
+============================================================
+ID    Name        Dept        Type              Salary
+------------------------------------------------------------
+101   Dr. Sharma  Physics     Full-Time      83,000.00
+102   Prof. Iyer  CS          Full-Time     110,750.00
+201   Neha        Maths       Part-Time      48,000.00
+202   Karan       English     Part-Time      29,250.00
+301   Riya        CS          Intern         11,040.00
+302   Imran       Physics     Intern          8,000.00
+------------------------------------------------------------
+TOTAL MONTHLY EXPENDITURE                         290,040.00

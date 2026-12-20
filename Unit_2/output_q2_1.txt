@@ -1,0 +1,49 @@
+
+1. View inventory  2. Add to cart  3. Checkout  0. Exit
+Choice: 
+Code   Item              Category        Price  Stock
+-----------------------------------------------------
+P101   Notebook          Stationery      60.00    100
+P102   Gel Pen Pack      Stationery     120.00     50
+P201   Rice 5kg          Grocery        350.00     40
+P202   Cooking Oil 1L    Grocery        180.00     30
+P301   Headphones        Electronics   1499.00     10
+P302   USB Cable         Electronics    249.00     25
+
+1. View inventory  2. Add to cart  3. Checkout  0. Exit
+Choice: Item code: Quantity: Added 10 x Notebook.
+
+1. View inventory  2. Add to cart  3. Checkout  0. Exit
+Choice: Item code: Quantity: Added 1 x Headphones.
+
+1. View inventory  2. Add to cart  3. Checkout  0. Exit
+Choice: Item code: Quantity: Added 3 x Gel Pen Pack.
+
+1. View inventory  2. Add to cart  3. Checkout  0. Exit
+Choice: Item code: Quantity: Invalid item code.
+
+1. View inventory  2. Add to cart  3. Checkout  0. Exit
+Choice: Item code: Quantity: Added 2 x USB Cable.
+
+1. View inventory  2. Add to cart  3. Checkout  0. Exit
+Choice: 
+========================================================
+                      TAX INVOICE                       
+Date/Time: 20-12-2026 17:06:30
+========================================================
+Item                Qty      Rate      Amount
+--------------------------------------------------------
+Notebook             10     60.00      600.00
+Headphones            1   1499.00     1499.00
+Gel Pen Pack          3    120.00      360.00
+USB Cable             2    249.00      498.00
+--------------------------------------------------------
+Subtotal                                         2957.00
+Discount (10%)                                   -295.70
+GST (18%)                                         479.03
+GRAND TOTAL                                      3141.00
+========================================================
+Unique categories purchased : ['Electronics', 'Stationery']
+Promotional items bought    : ['P102', 'P302']
+Promotional items not bought: ['P202']
+Thank you for shopping!

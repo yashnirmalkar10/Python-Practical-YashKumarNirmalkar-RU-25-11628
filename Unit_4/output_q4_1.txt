@@ -1,0 +1,18 @@
+========== SERVER LOG REPORT ==========
+Total lines      : 24
+Total words      : 155
+Total characters : 1247
+
+Severity counts:
+  INFO    : 16
+  WARNING : 4
+  ERROR   : 4
+
+Top 5 most frequent words (excluding severity labels):
+  1. database     5
+  2. user         5
+  3. successful   5
+  4. backup       4
+  5. payment      4
+
+Files written: server.log, report.txt, audit.txt

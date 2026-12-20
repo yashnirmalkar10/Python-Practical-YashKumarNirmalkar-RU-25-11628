@@ -1,0 +1,49 @@
+
+=== BANK MENU ===
+1.Create  2.Deposit  3.Withdraw  4.Transfer  5.Statement  6.Change interest rate  7.Credit interest  8.List all  0.Exit
+Choice: New 8-digit account number: Holder name: Opening balance: Account created.
+
+=== BANK MENU ===
+1.Create  2.Deposit  3.Withdraw  4.Transfer  5.Statement  6.Change interest rate  7.Credit interest  8.List all  0.Exit
+Choice: New 8-digit account number: Holder name: Opening balance: Account created.
+
+=== BANK MENU ===
+1.Create  2.Deposit  3.Withdraw  4.Transfer  5.Statement  6.Change interest rate  7.Credit interest  8.List all  0.Exit
+Choice: New 8-digit account number: Invalid account number (need exactly 8 digits).
+
+=== BANK MENU ===
+1.Create  2.Deposit  3.Withdraw  4.Transfer  5.Statement  6.Change interest rate  7.Credit interest  8.List all  0.Exit
+Choice: Account no: Amount: Deposited. New balance: 6500.0
+
+=== BANK MENU ===
+1.Create  2.Deposit  3.Withdraw  4.Transfer  5.Statement  6.Change interest rate  7.Credit interest  8.List all  0.Exit
+Choice: Account no: Amount: Error: Insufficient funds! Balance is 1000.00.
+
+=== BANK MENU ===
+1.Create  2.Deposit  3.Withdraw  4.Transfer  5.Statement  6.Change interest rate  7.Credit interest  8.List all  0.Exit
+Choice: From account: To account  : Amount: Transfer successful.
+
+=== BANK MENU ===
+1.Create  2.Deposit  3.Withdraw  4.Transfer  5.Statement  6.Change interest rate  7.Credit interest  8.List all  0.Exit
+Choice: Account no: Statement for Anita:
+   [17:06:48] OPEN            5000.00  Bal: 5000.00
+   [17:06:48] DEPOSIT         1500.00  Bal: 6500.00
+   [17:06:48] TRANSFER OUT        2000.00  Bal: 4500.00
+
+=== BANK MENU ===
+1.Create  2.Deposit  3.Withdraw  4.Transfer  5.Statement  6.Change interest rate  7.Credit interest  8.List all  0.Exit
+Choice: New rate %: Interest rate is now 5.5 %
+
+=== BANK MENU ===
+1.Create  2.Deposit  3.Withdraw  4.Transfer  5.Statement  6.Change interest rate  7.Credit interest  8.List all  0.Exit
+Choice: Account no: Monthly interest credited. Balance: 3013.75
+
+=== BANK MENU ===
+1.Create  2.Deposit  3.Withdraw  4.Transfer  5.Statement  6.Change interest rate  7.Credit interest  8.List all  0.Exit
+Choice:   12345678 | Anita      | Balance: 4500.00
+  87654321 | Bharat     | Balance: 3013.75
+Total accounts: 2 | Interest rate: 5.5%
+
+=== BANK MENU ===
+1.Create  2.Deposit  3.Withdraw  4.Transfer  5.Statement  6.Change interest rate  7.Credit interest  8.List all  0.Exit
+Choice: Thank you for banking with us.

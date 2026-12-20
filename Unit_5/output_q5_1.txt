@@ -1,0 +1,108 @@
+=== RAW DATA ===
+ Order_ID       Date Region    Category  Product  Units_Sold  Unit_Price
+     1001 2026-01-05  North Electronics   Laptop         3.0     55000.0
+     1002 2026-01-07  South   Furniture    Chair        10.0      2500.0
+     1003 2026-01-09   East Electronics    Phone         5.0     20000.0
+     1004 2026-01-12   West  Stationery  Pen Box        50.0       120.0
+     1005 2026-01-15  North   Furniture     Desk         NaN      7000.0
+     1006 2026-01-18  South Electronics   Tablet         4.0         NaN
+     1007 2026-01-20    NaN  Stationery Notebook        80.0        60.0
+     1008 2026-01-22   East   Furniture    Shelf         6.0      3200.0
+     1009 2026-01-25   West         NaN  Monitor         7.0      9500.0
+     1010 2026-01-28  North Electronics    Phone         6.0     21000.0
+     1011 2026-02-01  South  Stationery   Marker        40.0        35.0
+     1012 2026-02-04   East Electronics   Laptop         2.0     58000.0
+     1013 2026-02-06   West   Furniture    Chair         8.0      2600.0
+     1014 2026-02-09  North  Stationery  Pen Box        60.0       125.0
+     1015 2026-02-12  South Electronics    Phone         3.0     19500.0
+     1004 2026-01-12   West  Stationery  Pen Box        50.0       120.0
+     1012 2026-02-04   East Electronics   Laptop         2.0     58000.0
+
+Shape: (17, 7)
+Missing values per column:
+ Order_ID      0
+Date          0
+Region        1
+Category      1
+Product       0
+Units_Sold    1
+Unit_Price    1
+dtype: int64
+Duplicate rows: 2
+
+=== AFTER CLEANING === shape: (15, 7) | missing: 0
+
+Total_Sales (Series) head:
+ Order_ID
+1001    165000.0
+1002     25000.0
+1003    100000.0
+1004      6000.0
+1005     45500.0
+dtype: float64
+
+Cleaned data:
+ Order_ID       Date Region    Category  Product  Units_Sold  Unit_Price  Total_Sales
+     1001 2026-01-05  North Electronics   Laptop         3.0     55000.0     165000.0
+     1002 2026-01-07  South   Furniture    Chair        10.0      2500.0      25000.0
+     1003 2026-01-09   East Electronics    Phone         5.0     20000.0     100000.0
+     1004 2026-01-12   West  Stationery  Pen Box        50.0       120.0       6000.0
+     1005 2026-01-15  North   Furniture     Desk         6.5      7000.0      45500.0
+     1006 2026-01-18  South Electronics   Tablet         4.0      5100.0      20400.0
+     1007 2026-01-20  North  Stationery Notebook        80.0        60.0       4800.0
+     1008 2026-01-22   East   Furniture    Shelf         6.0      3200.0      19200.0
+     1009 2026-01-25   West Electronics  Monitor         7.0      9500.0      66500.0
+     1010 2026-01-28  North Electronics    Phone         6.0     21000.0     126000.0
+     1011 2026-02-01  South  Stationery   Marker        40.0        35.0       1400.0
+     1012 2026-02-04   East Electronics   Laptop         2.0     58000.0     116000.0
+     1013 2026-02-06   West   Furniture    Chair         8.0      2600.0      20800.0
+     1014 2026-02-09  North  Stationery  Pen Box        60.0       125.0       7500.0
+     1015 2026-02-12  South Electronics    Phone         3.0     19500.0      58500.0
+
+=== loc: Electronics with Total_Sales > 100000 ===
+ Order_ID Product Region  Total_Sales
+     1001  Laptop  North     165000.0
+     1010   Phone  North     126000.0
+     1012  Laptop   East     116000.0
+
+=== iloc: first 3 rows, columns 0-4 ===
+ Order_ID       Date Region    Category Product
+     1001 2026-01-05  North Electronics  Laptop
+     1002 2026-01-07  South   Furniture   Chair
+     1003 2026-01-09   East Electronics   Phone
+
+=== Summary by Region ===
+             sum     mean  count
+Region                          
+East    235200.0  78400.0      3
+North   348800.0  69760.0      5
+South   105300.0  26325.0      4
+West     93300.0  31100.0      3
+
+=== Summary by Category ===
+                  sum     mean  count
+Category                             
+Electronics  652400.0  93200.0      7
+Furniture    110500.0  27625.0      4
+Stationery    19700.0   4925.0      4
+
+=== Region x Category (sum of Total_Sales) ===
+Category  Electronics  Furniture  Stationery
+Region                                      
+East         216000.0    19200.0         0.0
+North        291000.0    45500.0     12300.0
+South         78900.0    25000.0      1400.0
+West          66500.0    20800.0      6000.0
+
+=== describe() ===
+       Units_Sold  Unit_Price  Total_Sales
+count       15.00       15.00        15.00
+mean        19.37    13582.67     52173.33
+std         25.16    18957.59     51824.28
+min          2.00       35.00      1400.00
+25%          4.50     1312.50     13350.00
+50%          6.50     5100.00     25000.00
+75%         25.00    19750.00     83250.00
+max         80.00    58000.00    165000.00
+
+Saved: sales_cleaned.csv
